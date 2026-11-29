@@ -465,9 +465,14 @@ const dialogDay = document.querySelector("#dialogDay");
 document.querySelector("#partnerNameTop").textContent =
   CONFIG.partnerName;
 
-document
-  .querySelector("#resetBtn")
-  .addEventListener("click", () => {
+const resetBtn = document.querySelector("#resetBtn");
+
+if (CONFIG.testMode) {
+
+  // Reset-Button nur im Testmodus anzeigen
+  resetBtn.style.display = "inline-block";
+
+  resetBtn.addEventListener("click", () => {
     const confirmed = confirm(
       "Wirklich alles zurücksetzen? 24 Tage emotionaler Fortschritt wären weg."
     );
@@ -484,6 +489,13 @@ document
       "Fortschritt gelöscht. Weihnachten ist unbeeindruckt."
     );
   });
+
+} else {
+
+  // Im echten Adventskalender komplett ausblenden
+  resetBtn.style.display = "none";
+
+}
 
 
 // =========================
