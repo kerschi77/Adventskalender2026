@@ -9,7 +9,7 @@ const CONFIG = {
 
   // Zum Testen true setzen. Dann sind alle 24 Türchen offen.
   // Vor der Veröffentlichung auf false setzen.
-  testMode: true,
+  testMode: false,
 
   // Endgegner-Code
   finalCode: "2412"
