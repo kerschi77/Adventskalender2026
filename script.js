@@ -649,11 +649,11 @@ function renderCalendar() {
       <span class="door-state">
         ${escapeHtml(stateText)}
       </span>
-
+    
       <span class="door-number">
         ${item.day}
       </span>
-
+    
       <span class="door-title">
         ${
           unlocked
