@@ -7,7 +7,7 @@ const CONFIG = {
   year: 2026,
   // Zum Testen true setzen. Dann sind alle 24 Türchen offen.
   // Vor der Veröffentlichung auf false setzen.
-  testMode: false,
+  testMode: true,
   finalCode: "2412"
 };
 
