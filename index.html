@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8d1b2b">
+  <title>24 Tage kontrollierte Weihnachtseskalation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <p class="eyebrow">Ein Adventskalender für <span id="partnerNameTop">dich</span></p>
+      <h1>24 Tage kontrollierte<br>Weihnachtseskalation</h1>
+      <p id="statusText" class="subtitle">Die App prüft gerade, wie viel Geduld du heute brauchst.</p>
+      <div class="hero-actions">
+        <button id="resetBtn" class="text-button" type="button">Fortschritt zurücksetzen</button>
+      </div>
+    </header>
+
+    <section aria-labelledby="calendarTitle">
+      <h2 id="calendarTitle" class="sr-only">Adventskalender</h2>
+      <div id="calendar" class="calendar"></div>
+    </section>
+  </main>
+
+  <dialog id="doorDialog" class="door-dialog" aria-labelledby="dialogTitle">
+    <form method="dialog" class="dialog-bar">
+      <span id="dialogDay" class="day-chip"></span>
+      <button class="close-button" aria-label="Türchen schließen">×</button>
+    </form>
+    <div id="dialogContent" class="dialog-content"></div>
+  </dialog>
+
+  <template id="toastTemplate">
+    <div class="toast" role="status" aria-live="polite"></div>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
